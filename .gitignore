@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+app_matplotlib_backup.py
+app_backup.py
+.DS_Store
